@@ -32,55 +32,439 @@
   </script>
   <style>
     .hero-bg {
-      background: linear-gradient(105deg, rgba(6, 13, 26, 0.94) 0%, rgba(11, 25, 44, 0.84) 55%, rgba(6, 13, 26, 0.72) 100%),
+      background: linear-gradient(180deg, rgba(6, 13, 26, 0.92) 0%, rgba(11, 25, 44, 0.85) 55%, rgba(6, 13, 26, 0.96) 100%),
                   url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
     }
     .glow-blue {
-      box-shadow: 0 0 35px rgba(0, 168, 255, 0.28);
+      box-shadow: 0 0 30px rgba(0, 168, 255, 0.25);
     }
   </style>
 </head>
 <body class="bg-brand-dark text-white font-sans antialiased selection:bg-brand-blue selection:text-white">
 
-  <div class="bg-gradient-to-r from-sky-600 via-brand-blue to-cyan-500 text-slate-950 text-xs sm:text-sm font-bold py-2 px-4 text-center sticky top-0 z-50 shadow-lg">
-    ✨ PRÉVIA EXCLUSIVA DESENVOLVIDA POR <span class="underline">RD DIGITAL</span> — Layout ilustrativo personalizável com fotos e valores reais da Ativaidade
-  </div>
+  <header class="sticky top-0 z-50 shadow-xl">
+    <div class="bg-gradient-to-r from-sky-600 via-brand-blue to-cyan-500 text-slate-950 text-[11px] sm:text-xs font-extrabold py-1.5 px-3 text-center leading-tight">
+      ✨ PRÉVIA EXCLUSIVA <span class="underline">RD DIGITAL</span> — Layout personalizável com fotos e valores reais da Ativaidade
+    </div>
 
-  <header class="bg-brand-dark/95 backdrop-blur-md border-b border-white/10 sticky top-8 sm:top-9 z-40">
-    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-blue to-blue-700 flex items-center justify-center shadow-md">
-          <i class="fa-solid fa-dumbbell text-white text-lg"></i>
-        </div>
-        <div>
-          <span class="font-display font-black text-xl tracking-tight text-white block leading-none">ATIVAIDADE</span>
-          <span class="text-[11px] uppercase tracking-[0.2em] text-brand-cyan font-semibold">Academia • Engenhoca</span>
-        </div>
-      </a>
+    <div class="bg-brand-dark/95 backdrop-blur-md border-b border-white/10">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+        <a href="#" class="flex items-center gap-2.5 shrink-0">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-blue to-blue-700 flex items-center justify-center shadow-md">
+            <i class="fa-solid fa-dumbbell text-white text-base"></i>
+          </div>
+          <div>
+            <span class="font-display font-black text-lg sm:text-xl tracking-tight text-white block leading-none">ATIVAIDADE</span>
+            <span class="text-[10px] uppercase tracking-[0.18em] text-brand-cyan font-semibold">Engenhoca • Niterói</span>
+          </div>
+        </a>
 
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
-        <a href="#modalidades" class="hover:text-brand-cyan transition">Modalidades</a>
-        <a href="#estrutura" class="hover:text-brand-cyan transition">Estrutura</a>
-        <a href="#planos" class="hover:text-brand-cyan transition">Planos</a>
-        <a href="#imc" class="hover:text-brand-cyan transition">Calculadora IMC</a>
-        <a href="#localizacao" class="hover:text-brand-cyan transition">Localização</a>
-      </nav>
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+          <a href="#modalidades" class="hover:text-brand-cyan transition">Modalidades</a>
+          <a href="#horarios" class="hover:text-brand-cyan transition">Grade de Horários</a>
+          <a href="#estrutura" class="hover:text-brand-cyan transition">Estrutura</a>
+          <a href="#planos" class="hover:text-brand-cyan transition">Planos</a>
+          <a href="#imc" class="hover:text-brand-cyan transition">Calculadora IMC</a>
+        </nav>
 
-      <a href="https://wa.me/5521974722016?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Academia%20Ativaidade%20e%20gostaria%20de%20agendar%20uma%20aula%20experimental!" target="_blank"
-         class="bg-brand-blue hover:bg-sky-400 text-slate-950 font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-full transition flex items-center gap-2 shadow-lg">
-        <i class="fa-brands fa-whatsapp text-base"></i>
-        <span>Aula Experimental</span>
-      </a>
+        <a href="https://wa.me/5521974722016?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Academia%20Ativaidade%20e%20gostaria%20de%20agendar%20uma%20aula%20experimental!" target="_blank"
+           class="bg-brand-blue hover:bg-sky-400 text-slate-950 font-extrabold text-xs px-3.5 py-2.5 rounded-full transition flex items-center gap-1.5 shadow-lg shrink-0">
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+          <span>Aula Grátis</span>
+        </a>
+      </div>
+
+      <div class="md:hidden flex items-center gap-2 overflow-x-auto px-4 py-2 border-t border-white/5 text-[11px] font-semibold text-slate-300 whitespace-nowrap">
+        <a href="#modalidades" class="bg-white/5 px-3 py-1 rounded-full">Modalidades</a>
+        <a href="#horarios" class="bg-white/5 px-3 py-1 rounded-full">Horários</a>
+        <a href="#estrutura" class="bg-white/5 px-3 py-1 rounded-full">Fotos & Estrutura</a>
+        <a href="#planos" class="bg-white/5 px-3 py-1 rounded-full">Planos</a>
+        <a href="#imc" class="bg-white/5 px-3 py-1 rounded-full">IMC</a>
+      </div>
     </div>
   </header>
 
-  <section class="hero-bg min-h-[86vh] flex items-center relative overflow-hidden border-b border-white/10">
-    <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-12 gap-10 items-center">
-      <div class="md:col-span-7 space-y-6">
-        <div class="inline-flex items-center gap-2 bg-white/10 border border-brand-blue/40 rounded-full px-4 py-1.5 text-xs sm:text-sm font-semibold text-brand-cyan">
+  <section class="hero-bg py-12 sm:py-20 relative border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 bg-white/10 border border-brand-blue/40 rounded-full px-3.5 py-1.5 text-[11px] sm:text-xs font-semibold text-brand-cyan">
           <i class="fa-solid fa-fire text-amber-400"></i>
-          <span>PROJETO VERÃO • MATRÍCULAS ABERTAS NA ENGENHOCA</span>
+          <span>MATRÍCULAS ABERTAS NA ENGENHOCA</span>
         </div>
 
-        <h1 class="font-display font-black text-4xl sm:text-5xl lg:text-6xl leading-[1.08] tracking-tight">
-          Transforme seu corpo e sua saúde na <span class="text-transparent bg-clip-text bg-gradient-
+        <h1 class="font-display font-black text-3xl sm:text-5xl lg:text-6xl leading-[1.12] tracking-tight">
+          Transforme seu corpo e sua saúde na <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-blue to-cyan-300">melhor estrutura</span> da região.
+        </h1>
+
+        <p class="text-slate-300 text-sm sm:text-lg max-w-xl leading-relaxed">
+          Musculação completa, acompanhamento próximo de professores qualificados e um ambiente climatizado feito para você ter resultados reais.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-1">
+          <a href="https://wa.me/5521974722016?text=Ol%C3%A1!%20Quero%20agendar%20minha%20aula%20experimental%20gratuita%20na%20Ativaidade!" target="_blank"
+             class="bg-brand-blue hover:bg-sky-400 text-slate-950 font-display font-extrabold text-sm px-6 py-4 rounded-xl transition flex items-center justify-center gap-2.5 glow-blue">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            AGENDAR AULA GRATUITA
+          </a>
+          <a href="#planos"
+             class="bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm px-6 py-4 rounded-xl transition text-center">
+            Ver Planos e Horários
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 pt-5 border-t border-white/15 max-w-md">
+          <div>
+            <p class="font-display font-black text-xl sm:text-3xl text-brand-cyan">4.8 ★</p>
+            <p class="text-[11px] text-slate-400">Nota no Google</p>
+          </div>
+          <div>
+            <p class="font-display font-black text-xl sm:text-3xl text-white">+15h</p>
+            <p class="text-[11px] text-slate-400">Aberto por dia</p>
+          </div>
+          <div>
+            <p class="font-display font-black text-xl sm:text-3xl text-white">100%</p>
+            <p class="text-[11px] text-slate-400">Foco no aluno</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="md:col-span-5">
+        <div class="bg-brand-card/95 backdrop-blur-md border border-brand-blue/30 rounded-3xl p-6 shadow-2xl space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="bg-emerald-500/20 text-emerald-300 text-[11px] font-bold px-3 py-1 rounded-full border border-emerald-500/30">
+              ● VAGAS PROMOCIONAIS
+            </span>
+            <span class="text-xs text-slate-400">Niterói • RJ</span>
+          </div>
+
+          <h2 class="font-display font-extrabold text-xl leading-snug">
+            Comece hoje com avaliação e treino montado para o seu objetivo
+          </h2>
+
+          <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300">
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-circle-check text-brand-blue"></i>
+              <span>Aparelhos modernos e área livre completa</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-circle-check text-brand-blue"></i>
+              <span>Professores presentes no salão o tempo todo</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-circle-check text-brand-blue"></i>
+              <span>Ambiente familiar, seguro e climatizado</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-circle-check text-brand-blue"></i>
+              <span>Convênios Wellhub (Gympass) e TotalPass*</span>
+            </li>
+          </ul>
+
+          <a href="https://wa.me/5521974722016?text=Ol%C3%A1!%20Gostaria%20de%20saber%20os%20valores%20e%20condi%C3%A7%C3%B5es%20de%20matr%C3%ADcula%20na%20Ativaidade." target="_blank"
+             class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-display font-extrabold py-3.5 rounded-xl transition flex items-center justify-center gap-2 text-xs sm:text-sm shadow-lg">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            FALAR COM A RECEPÇÃO AGORA
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modalidades" class="py-16 bg-brand-navy">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-10 space-y-2">
+        <span class="text-brand-cyan font-bold text-xs uppercase tracking-[0.25em]">O que oferecemos</span>
+        <h2 class="font-display font-black text-2xl sm:text-4xl">Modalidades e Treinos</h2>
+        <p class="text-slate-400 text-xs sm:text-sm">As imagens abaixo são ilustrativas — substituímos pelas fotos reais das aulas e aparelhos da Ativaidade.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-brand-card rounded-2xl overflow-hidden border border-white/10">
+          <div class="h-44 relative">
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=800&q=80" alt="Musculação" class="w-full h-full object-cover">
+            <span class="absolute bottom-2 left-2 bg-black/75 text-brand-cyan text-[10px] font-semibold px-2.5 py-1 rounded-md border border-white/10">📸 Espaço para foto real</span>
+          </div>
+          <div class="p-5 space-y-1.5">
+            <h3 class="font-display font-bold text-lg">Musculação</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">Equipamentos biomecânicos, pesos livres e ficha personalizada atualizada periodicamente.</p>
+          </div>
+        </div>
+
+        <div class="bg-brand-card rounded-2xl overflow-hidden border border-white/10">
+          <div class="h-44 relative">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" alt="Funcional" class="w-full h-full object-cover">
+            <span class="absolute bottom-2 left-2 bg-black/75 text-brand-cyan text-[10px] font-semibold px-2.5 py-1 rounded-md border border-white/10">📸 Espaço para foto real</span>
+          </div>
+          <div class="p-5 space-y-1.5">
+            <h3 class="font-display font-bold text-lg">Funcional & HIIT</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">Aulas dinâmicas de alta queima calórica para ganhar fôlego, agilidade e definição.</p>
+          </div>
+        </div>
+
+        <div class="bg-brand-card rounded-2xl overflow-hidden border border-white/10">
+          <div class="h-44 relative">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=80" alt="Cardio" class="w-full h-full object-cover">
+            <span class="absolute bottom-2 left-2 bg-black/75 text-brand-cyan text-[10px] font-semibold px-2.5 py-1 rounded-md border border-white/10">📸 Espaço para foto real</span>
+          </div>
+          <div class="p-5 space-y-1.5">
+            <h3 class="font-display font-bold text-lg">Área Cardio</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">Esteiras, bikes e elípticos modernos para saúde cardiovascular e resistência física.</p>
+          </div>
+        </div>
+
+        <div class="bg-brand-card rounded-2xl overflow-hidden border border-white/10">
+          <div class="h-44 relative">
+            <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=800&q=80" alt="Aulas Coletivas" class="w-full h-full object-cover">
+            <span class="absolute bottom-2 left-2 bg-black/75 text-brand-cyan text-[10px] font-semibold px-2.5 py-1 rounded-md border border-white/10">📸 Espaço para foto real</span>
+          </div>
+          <div class="p-5 space-y-1.5">
+            <h3 class="font-display font-bold text-lg">Aulas Coletivas</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">Turmas animadas com professores motivadores para manter a constância na semana.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="horarios" class="py-16 bg-brand-dark border-t border-white/10">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="text-center mb-8 space-y-2">
+        <span class="text-brand-cyan font-bold text-xs uppercase tracking-[0.25em]">Função Interativa</span>
+        <h2 class="font-display font-black text-2xl sm:text-4xl">Grade de Aulas e Funcionamento</h2>
+        <p class="text-slate-400 text-xs sm:text-sm">Seus alunos consultam os horários pelo celular sem precisar chamar na recepção.</p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-2 mb-6">
+        <button onclick="filtrarHorario('seg-qua-sex')" id="btn-seg" class="tab-btn bg-brand-blue text-slate-950 font-bold text-xs px-4 py-2 rounded-full">Seg • Qua • Sex</button>
+        <button onclick="filtrarHorario('ter-qui')" id="btn-ter" class="tab-btn bg-brand-card text-slate-300 font-bold text-xs px-4 py-2 rounded-full border border-white/10">Ter • Qui</button>
+        <button onclick="filtrarHorario('sabado')" id="btn-sab" class="tab-btn bg-brand-card text-slate-300 font-bold text-xs px-4 py-2 rounded-full border border-white/10">Sábado</button>
+      </div>
+
+      <div id="lista-horarios" class="bg-brand-card border border-white/10 rounded-2xl divide-y divide-white/10 text-sm">
+        <div class="p-4 flex items-center justify-between">
+          <div><span class="font-bold text-brand-cyan">06:00 às 22:00</span> — Musculação Livre</div>
+          <span class="text-xs bg-emerald-500/20 text-emerald-300 px-2.5 py-1 rounded-full">Salão Aberto</span>
+        </div>
+        <div class="p-4 flex items-center justify-between">
+          <div><span class="font-bold text-brand-cyan">08:00</span> — Treino Funcional & Abdômen</div>
+          <span class="text-xs text-slate-400">Turma Manhã</span>
+        </div>
+        <div class="p-4 flex items-center justify-between">
+          <div><span class="font-bold text-brand-cyan">18:30</span> — Circuito HIIT Queima Total</div>
+          <span class="text-xs text-slate-400">Turma Noite</span>
+        </div>
+        <div class="p-4 flex items-center justify-between">
+          <div><span class="font-bold text-brand-cyan">19:30</span> — Ritmos / Dance Mix</div>
+          <span class="text-xs text-slate-400">Sala Coletiva</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="estrutura" class="py-16 bg-brand-navy border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+      <div class="grid grid-cols-2 gap-3">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=700&q=80" alt="Salão" class="rounded-2xl h-52 w-full object-cover border border-white/10">
+          <span class="absolute bottom-2 left-2 bg-black/75 text-white text-[10px] px-2 py-0.5 rounded">📸 Foto real do salão</span>
+        </div>
+        <div class="relative mt-5">
+          <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&w=700&q=80" alt="Equipamentos" class="rounded-2xl h-52 w-full object-cover border border-white/10">
+          <span class="absolute bottom-2 left-2 bg-black/75 text-white text-[10px] px-2 py-0.5 rounded">📸 Foto real dos aparelhos</span>
+        </div>
+      </div>
+
+      <div class="space-y-5">
+        <span class="text-brand-cyan font-bold text-xs uppercase tracking-[0.25em]">Diferenciais</span>
+        <h2 class="font-display font-black text-2xl sm:text-4xl leading-tight">
+          Aqui você não é apenas mais um número na catraca
+        </h2>
+        <p class="text-slate-300 text-sm leading-relaxed">
+          Na <strong>Ativaidade</strong>, nossa equipe acompanha sua execução de perto desde o primeiro dia, com ficha montada para o seu objetivo.
+        </p>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="bg-brand-card p-3.5 rounded-xl border border-white/10">
+            <i class="fa-solid fa-user-check text-brand-blue text-lg mb-1"></i>
+            <h4 class="font-bold text-xs sm:text-sm">Acompanhamento Real</h4>
+          </div>
+          <div class="bg-brand-card p-3.5 rounded-xl border border-white/10">
+            <i class="fa-solid fa-snowflake text-brand-blue text-lg mb-1"></i>
+            <h4 class="font-bold text-xs sm:text-sm">Ambiente Climatizado</h4>
+          </div>
+          <div class="bg-brand-card p-3.5 rounded-xl border border-white/10">
+            <i class="fa-solid fa-clock text-brand-blue text-lg mb-1"></i>
+            <h4 class="font-bold text-xs sm:text-sm">Horário Estendido</h4>
+          </div>
+          <div class="bg-brand-card p-3.5 rounded-xl border border-white/10">
+            <i class="fa-solid fa-heart-pulse text-brand-blue text-lg mb-1"></i>
+            <h4 class="font-bold text-xs sm:text-sm">Clima Acolhedor</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="planos" class="py-16 bg-brand-dark border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-10 space-y-2">
+        <span class="text-brand-cyan font-bold text-xs uppercase tracking-[0.25em]">Planos Flexíveis</span>
+        <h2 class="font-display font-black text-2xl sm:text-4xl">Escolha seu plano ideal</h2>
+        <p class="text-slate-400 text-xs">*Valores ilustrativos — atualizamos com a tabela oficial da academia.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 items-center">
+        <div class="bg-brand-card border border-white/10 rounded-3xl p-6 space-y-5">
+          <div>
+            <h3 class="font-display font-bold text-xl">Plano Mensal</h3>
+            <p class="text-xs text-slate-400">Sem fidelidade</p>
+          </div>
+          <div class="flex items-baseline gap-1">
+            <span class="text-sm text-slate-400">R$</span>
+            <span class="font-display font-black text-4xl">109</span>
+            <span class="text-sm text-slate-400">/mês</span>
+          </div>
+          <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300 border-t border-white/10 pt-4">
+            <li><i class="fa-solid fa-check text-brand-blue mr-2"></i> Musculação livre</li>
+            <li><i class="fa-solid fa-check text-brand-blue mr-2"></i> Montagem de treino</li>
+          </ul>
+          <a href="https://wa.me/5521974722016?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Plano%20Mensal%20da%20Ativaidade." target="_blank"
+             class="block text-center bg-white/10 hover:bg-white/20 font-bold py-3.5 rounded-xl text-xs sm:text-sm transition">
+            Consultar Plano Mensal
+          </a>
+        </div>
+
+        <div class="bg-gradient-to-b from-sky-900/60 to-brand-card border-2 border-brand-blue rounded-3xl p-7 space-y-5 relative shadow-2xl glow-blue">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-blue text-slate-950 font-display font-black text-[11px] px-3.5 py-0.5 rounded-full uppercase">
+            Mais Escolhido
+          </span>
+          <div>
+            <h3 class="font-display font-bold text-2xl">Plano Trimestral</h3>
+            <p class="text-xs text-brand-cyan">Melhor custo-benefício</p>
+          </div>
+          <div class="flex items-baseline gap-1">
+            <span class="text-sm text-slate-300">R$</span>
+            <span class="font-display font-black text-5xl">89</span>
+            <span class="text-sm text-slate-300">/mês</span>
+          </div>
+          <ul class="space-y-2.5 text-xs sm:text-sm text-slate-200 border-t border-white/15 pt-4">
+            <li><i class="fa-solid fa-check text-brand-cyan mr-2"></i> Musculação + Aulas Coletivas</li>
+            <li><i class="fa-solid fa-check text-brand-cyan mr-2"></i> Taxa de matrícula isenta</li>
+            <li><i class="fa-solid fa-check text-brand-cyan mr-2"></i> Reavaliação a cada 45 dias</li>
+          </ul>
+          <a href="https://wa.me/5521974722016?text=Ol%C3%A1!%20Quero%20garantir%20o%20Plano%20Trimestral%20na%20Ativaidade!" target="_blank"
+             class="block text-center bg-brand-blue hover:bg-sky-400 text-slate-950 font-display font-extrabold py-4 rounded-xl text-xs sm:text-sm transition">
+            GARANTIR ESSA CONDIÇÃO
+          </a>
+        </div>
+
+        <div class="bg-brand-card border border-white/10 rounded-3xl p-6 space-y-5">
+          <div>
+            <h3 class="font-display font-bold text-xl">Plano Semestral</h3>
+            <p class="text-xs text-slate-400">Maior economia</p>
+          </div>
+          <div class="flex items-baseline gap-1">
+            <span class="text-sm text-slate-400">R$</span>
+            <span class="font-display font-black text-4xl">79</span>
+            <span class="text-sm text-slate-400">/mês</span>
+          </div>
+          <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300 border-t border-white/10 pt-4">
+            <li><i class="fa-solid fa-check text-brand-blue mr-2"></i> Musculação + Aulas Coletivas</li>
+            <li><i class="fa-solid fa-check text-brand-blue mr-2"></i> Matrícula 100% grátis</li>
+          </ul>
+          <a href="https://wa.me/5521974722016?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Plano%20Semestral%20da%20Ativaidade." target="_blank"
+             class="block text-center bg-white/10 hover:bg-white/20 font-bold py-3.5 rounded-xl text-xs sm:text-sm transition">
+            Consultar Plano Semestral
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="imc" class="py-16 bg-brand-navy border-t border-white/10">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="bg-brand-card border border-brand-blue/30 rounded-3xl p-6 sm:p-8 grid md:grid-cols-2 gap-6 items-center">
+        <div class="space-y-2">
+          <span class="text-brand-cyan font-bold text-xs uppercase tracking-widest">Ferramenta Interativa</span>
+          <h3 class="font-display font-black text-2xl">Calculadora de IMC</h3>
+          <p class="text-slate-400 text-xs sm:text-sm">Ajuda o visitante a descobrir seu objetivo e já chamar a academia no WhatsApp.</p>
+        </div>
+
+        <div class="space-y-3">
+          <div class="grid grid-cols-2 gap-3">
+            <input id="peso" type="number" placeholder="Peso (kg) Ex: 75" class="w-full bg-brand-dark border border-white/15 rounded-xl px-3.5 py-3 text-white text-xs sm:text-sm">
+            <input id="altura" type="number" placeholder="Altura (cm) Ex: 172" class="w-full bg-brand-dark border border-white/15 rounded-xl px-3.5 py-3 text-white text-xs sm:text-sm">
+          </div>
+          <button onclick="calcularIMC()" class="w-full bg-brand-blue text-slate-950 font-display font-extrabold py-3 rounded-xl text-xs sm:text-sm">
+            CALCULAR MEU IMC
+          </button>
+          <div id="resultado-imc" class="hidden bg-brand-dark border border-brand-cyan/40 rounded-xl p-3 text-xs text-center"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-brand-dark py-8 px-4 border-t border-white/10 text-center text-xs text-slate-500 space-y-2">
+    <p>© 2026 Academia Ativaidade — Engenhoca, Niterói/RJ.</p>
+    <p class="text-slate-400">Modelo demonstrativo criado por <strong class="text-brand-cyan">RD Digital</strong> • Sites e Landing Pages Profissionais</p>
+  </footer>
+
+  <a href="https://wa.me/5521974722016?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Academia%20Ativaidade." target="_blank"
+     class="fixed bottom-4 right-4 z-50 bg-emerald-500 text-slate-950 w-13 h-13 p-3.5 rounded-full flex items-center justify-center shadow-2xl">
+    <i class="fa-brands fa-whatsapp text-2xl"></i>
+  </a>
+
+  <script>
+    const grades = {
+      'seg-qua-sex': [
+        { hora: '06:00 às 22:00', aula: 'Musculação Livre', tag: 'Salão Aberto' },
+        { hora: '08:00', aula: 'Treino Funcional & Abdômen', tag: 'Turma Manhã' },
+        { hora: '18:30', aula: 'Circuito HIIT Queima Total', tag: 'Turma Noite' },
+        { hora: '19:30', aula: 'Ritmos / Dance Mix', tag: 'Sala Coletiva' }
+      ],
+      'ter-qui': [
+        { hora: '06:00 às 22:00', aula: 'Musculação Livre', tag: 'Salão Aberto' },
+        { hora: '09:00', aula: 'Alongamento & Mobilidade', tag: 'Turma Manhã' },
+        { hora: '19:00', aula: 'Step & Localizada', tag: 'Sala Coletiva' }
+      ],
+      'sabado': [
+        { hora: '08:00 às 13:00', aula: 'Musculação Livre + Treino com Amigo', tag: 'Sábado' },
+        { hora: '09:30', aula: 'Aulão Especial de Funcional', tag: 'Turma Única' }
+      ]
+    };
+
+    function filtrarHorario(dia) {
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.remove('bg-brand-blue', 'text-slate-950');
+        b.classList.add('bg-brand-card', 'text-slate-300');
+      });
+      const map = { 'seg-qua-sex': 'btn-seg', 'ter-qui': 'btn-ter', 'sabado': 'btn-sab' };
+      const active = document.getElementById(map[dia]);
+      active.classList.remove('bg-brand-card', 'text-slate-300');
+      active.classList.add('bg-brand-blue', 'text-slate-950');
+
+      const box = document.getElementById('lista-horarios');
+      box.innerHTML = grades[dia].map(item => `
+        <div class="p-4 flex items-center justify-between">
+          <div><span class="font-bold text-brand-cyan">${item.hora}</span> — ${item.aula}</div>
+          <span class="text-xs text-slate-400">${item.tag}</span>
+        </div>
+      `).join('');
+    }
+
+    function calcularIMC() {
+      const peso = parseFloat(document.getElementById('peso').value);
+      const alturaCm = parseFloat(document.getElementById('altura').value);
+      const box = document.getElementById('resultado-imc');
+      if (!peso || !alturaCm || alturaCm < 100) {
+        box.innerHTML = 'Preencha seu peso e altura em cm (ex: 172).';
+        box.classList.remove('hidden');
+        return;
+      }
+      const imc = (peso / Math.pow(alturaCm / 100, 2)).toFixed(1);
+      let status = imc < 18.5 ? 'Foco em ganho de massa muscular.' : imc < 25 ? 'Peso saudável — ideal para definição.' : 'Treino combinado com cardio traz resultado rápido.';
+      box.innerHTML = `<strong class="text-brand-cyan">Seu IMC é ${imc}</strong> — <span class="text-slate-300">${status}</span>`;
+      box.classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
