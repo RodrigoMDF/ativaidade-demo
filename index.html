@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academia Ativaidade | Engenhoca — Niterói</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Montserrat', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#060D1A',
+              navy: '#0B192C',
+              card: '#10233E',
+              blue: '#00A8FF',
+              cyan: '#38BDF8',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .hero-bg {
+      background: linear-gradient(105deg, rgba(6, 13, 26, 0.94) 0%, rgba(11, 25, 44, 0.84) 55%, rgba(6, 13, 26, 0.72) 100%),
+                  url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    }
+    .glow-blue {
+      box-shadow: 0 0 35px rgba(0, 168, 255, 0.28);
+    }
+  </style>
+</head>
+<body class="bg-brand-dark text-white font-sans antialiased selection:bg-brand-blue selection:text-white">
+
+  <div class="bg-gradient-to-r from-sky-600 via-brand-blue to-cyan-500 text-slate-950 text-xs sm:text-sm font-bold py-2 px-4 text-center sticky top-0 z-50 shadow-lg">
+    ✨ PRÉVIA EXCLUSIVA DESENVOLVIDA POR <span class="underline">RD DIGITAL</span> — Layout ilustrativo personalizável com fotos e valores reais da Ativaidade
+  </div>
+
+  <header class="bg-brand-dark/95 backdrop-blur-md border-b border-white/10 sticky top-8 sm:top-9 z-40">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-blue to-blue-700 flex items-center justify-center shadow-md">
+          <i class="fa-solid fa-dumbbell text-white text-lg"></i>
+        </div>
+        <div>
+          <span class="font-display font-black text-xl tracking-tight text-white block leading-none">ATIVAIDADE</span>
+          <span class="text-[11px] uppercase tracking-[0.2em] text-brand-cyan font-semibold">Academia • Engenhoca</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#modalidades" class="hover:text-brand-cyan transition">Modalidades</a>
+        <a href="#estrutura" class="hover:text-brand-cyan transition">Estrutura</a>
+        <a href="#planos" class="hover:text-brand-cyan transition">Planos</a>
+        <a href="#imc" class="hover:text-brand-cyan transition">Calculadora IMC</a>
+        <a href="#localizacao" class="hover:text-brand-cyan transition">Localização</a>
+      </nav>
+
+      <a href="https://wa.me/5521974722016?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Academia%20Ativaidade%20e%20gostaria%20de%20agendar%20uma%20aula%20experimental!" target="_blank"
+         class="bg-brand-blue hover:bg-sky-400 text-slate-950 font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-full transition flex items-center gap-2 shadow-lg">
+        <i class="fa-brands fa-whatsapp text-base"></i>
+        <span>Aula Experimental</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="hero-bg min-h-[86vh] flex items-center relative overflow-hidden border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-12 gap-10 items-center">
+      <div class="md:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-white/10 border border-brand-blue/40 rounded-full px-4 py-1.5 text-xs sm:text-sm font-semibold text-brand-cyan">
+          <i class="fa-solid fa-fire text-amber-400"></i>
+          <span>PROJETO VERÃO • MATRÍCULAS ABERTAS NA ENGENHOCA</span>
+        </div>
+
+        <h1 class="font-display font-black text-4xl sm:text-5xl lg:text-6xl leading-[1.08] tracking-tight">
+          Transforme seu corpo e sua saúde na <span class="text-transparent bg-clip-text bg-gradient-
